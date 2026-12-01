@@ -25,7 +25,7 @@ menu bar and starts with your Mac.
 The app is signed with a Developer ID and notarized by Apple. It is distributed here rather than
 on the App Store because capturing system audio is not something a sandboxed app is allowed to do.
 
-## What's new in 4
+## What's new in 4.0.2
 
 - Add UPnP Support
 - Add Multi Room Audio
